@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vedant2652031-byte.github.io/DUSTLINE-FPS/sitemap.xml
